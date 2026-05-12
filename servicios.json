@@ -5,7 +5,7 @@
         "categoria":"Salud",
         "descripcion":"Registro y seguimiento de medicamentos.",
         "responsable":"Personal de enfermería",
-        "imagen":"img/medicamentos.jpg"
+        "imagen":"medicamentos.jpg"
     },
 
     {
@@ -14,7 +14,7 @@
         "categoria":"Rehabilitación",
         "descripcion":"Ejercicios para mejorar movilidad.",
         "responsable":"Fisioterapeuta",
-        "imagen":"img/salud.jpg"
+        "imagen":"salud.jpg"
      },
   {
     "id": 3,
@@ -22,7 +22,7 @@
     "categoria": "Nutrición",
     "descripcion": "Plan de comidas balanceadas.",
     "responsable": "Nutricionista",
-    "imagen":"img/comida.webp"
+    "imagen":"comida.webp"
   },
   {
     "id": 4,
@@ -30,7 +30,7 @@
     "categoria": "Recreación",
     "descripcion": "Juegos y dinámicas grupales.",
     "responsable": "Animador social",
-    "imagen":"img/actividades.jpg"
+    "imagen":"actividades.jpg"
   },
   {
     "id": 5,
@@ -38,7 +38,7 @@
     "categoria": "Salud",
     "descripcion": "Consultas médicas periódicas.",
     "responsable": "Doctor general",
-    "imagen":"img/medica.webp"
+    "imagen":"medica.webp"
   },
   {
     "id": 6,
@@ -46,6 +46,6 @@
     "categoria": "Bienestar",
     "descripcion": "Atención emocional y terapia.",
     "responsable": "Psicólogo",
-    "imagen":"img/apoyo.png"
+    "imagen":"apoyo.png"
   }
 ]
